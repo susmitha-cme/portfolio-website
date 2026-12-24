@@ -1,0 +1,16 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #2b2d42;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.badge {
+    font-weight: 500;
+}
+
+section {
+    scroll-margin-top: 60px;
+}
